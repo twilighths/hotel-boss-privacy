@@ -1,0 +1,1 @@
+# hotel-boss-privacy
